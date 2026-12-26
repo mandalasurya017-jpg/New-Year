@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Year</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="S Logo.png">
+</head>
+<body>
+<canvas id="fireworks"></canvas>
+
+    <div class="stars"></div>
+
+    <main class="container">
+        <div class="card" id="welcome">
+            <!-- <img src="S Logo.png" alt="Surya Logo" class="logo"> -->
+            <p class="small-title">A NEW BEGINNING</p>
+
+            <h1>Hello!</h1>
+
+            <p class="description">
+                A new year, a new chapter, and new possibilities.
+            </p>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter your name..."
+                maxlength="40"
+            >
+
+            <button onclick="showGreeting()">
+                Continue →
+            </button>
+        </div>
+
+        <div class="card hidden" id="greeting">
+            <!-- <img src="S Logo.png" alt="Surya Logo" class="logo"> -->
+            <p class="small-title">A MESSAGE FOR YOU</p>
+
+            <h1>Happy New Year!</h1>
+
+            <h2 id="userName"></h2>
+
+            <p class="message" id="messageText"></p>
+
+            <div class="decoration">✦ ✧ ✦</div>
+
+            <button onclick="goBack()">
+                Back
+            </button>
+        </div>
+        <p class="creator">
+             ༺ Made by Surya ༻
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
