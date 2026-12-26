@@ -1,0 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain HTML/CSS/JS site: there is no build command, the folder is published as it is.
+[build]
+  publish = "web_new.year"
